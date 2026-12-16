@@ -1,1 +1,0 @@
-import{d as e,b as o,c as t,e as s}from"./index-DnV-5IpM.js";const a={class:"flex flex-col space-y-8 mb-8"},c=s("p",null,"Draft.",-1),n=[c],d=e({__name:"InformationTheoryPost",setup(_){return(r,l)=>(o(),t("div",a,n))}});export{d as default};
