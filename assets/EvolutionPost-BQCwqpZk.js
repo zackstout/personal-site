@@ -1,0 +1,1 @@
+import{d as e,b as o,c as t,e as s}from"./index-CUWcRv_r.js";const c={class:"flex flex-col space-y-8 mb-8"},a=s("p",null,"Draft.",-1),n=[a],d=e({__name:"EvolutionPost",setup(_){return(l,r)=>(o(),t("div",c,n))}});export{d as default};

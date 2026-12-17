@@ -1,1 +1,0 @@
-import{d as e,b as s,c as t,e as o}from"./index-Dr73FbdC.js";const a={class:"flex flex-col space-y-8 mb-8"},c=o("p",null,"Draft.",-1),n=[c],d=e({__name:"BayesPost",setup(_){return(r,l)=>(s(),t("div",a,n))}});export{d as default};
