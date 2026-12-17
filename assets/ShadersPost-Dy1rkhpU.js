@@ -1,4 +1,4 @@
-import{C as Y}from"./CodeBlock--SKGSMKn.js";import{d as I,r as S,o as te,C as ae,D as Z,b as f,c as m,e,j as J,t as x,p as C,_ as M,l as G,F as K,i as Q,n as N,g as y,s as z,k as ce,y as de,z as he,v as V,x as U,A as oe,w,u as W,f as o,E as ue}from"./index-HiYWTnHn.js";import{F as q}from"./Footnote-Ci2cPHCB.js";const fe={class:"shader-canvas"},pe={key:1,class:"error"},me=`#ifdef GL_FRAGMENT_PRECISION_HIGH
+import{C as Y}from"./CodeBlock-BTa1cgo4.js";import{d as I,r as S,o as te,C as ae,D as Z,b as f,c as m,e,j as J,t as x,p as C,_ as M,l as G,F as K,i as Q,n as N,g as y,s as z,k as ce,y as de,z as he,v as V,x as U,A as oe,w,u as W,f as o,E as ue}from"./index-Dr73FbdC.js";import{F as q}from"./Footnote-bBVpmXSB.js";const fe={class:"shader-canvas"},pe={key:1,class:"error"},me=`#ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
 #else
 precision mediump float;
